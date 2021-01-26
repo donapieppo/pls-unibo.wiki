@@ -1,0 +1,31 @@
+8 ambiti
+
+# Biologia e Biotecnologie
+# Chimica
+# Fisica
+# Geologia
+# Informatica
+# Matematica
+# Scienze Naturali e Ambientali
+# Statistica
+
+
+----
+
+
+almeno 3 tipologie di utente per cui "agevolare" la ricerca di contenuti, in particolare eventi:
+
+# studente di scuola superiore
+# insegnante di scuola superiore
+# studente universitario
+
+
+----
+
+
+tipologie di evento:
+* laboratori per studenti
+* laboratori per insegnanti
+* corsi di formazione per insegnanti
+* divulgazione
+
