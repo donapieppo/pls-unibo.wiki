@@ -23,9 +23,19 @@ almeno 3 tipologie di utente per cui "agevolare" la ricerca di contenuti, in par
 ----
 
 
-tipologie di evento:
+almeno 4 tipologie di evento:
 * laboratori per studenti
 * laboratori per insegnanti
 * corsi di formazione per insegnanti
 * divulgazione
 
+
+----
+
+
+
+
+
+gli eventi hanno
+1 tipologia
+1 o più ambiti - tutti gli ambiti
