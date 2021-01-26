@@ -33,9 +33,6 @@ almeno 4 tipologie di evento:
 ----
 
 
-
-
-
 gli eventi hanno
-1 tipologia
-1 o più ambiti - tutti gli ambiti
+* 1 tipologia
+* 1 o più ambiti - tutti gli ambiti
