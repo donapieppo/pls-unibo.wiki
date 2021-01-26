@@ -13,11 +13,12 @@
 ----
 
 
-almeno 3 tipologie di utente per cui "agevolare" la ricerca di contenuti, in particolare eventi:
+almeno 3 categorie di navigatori per cui "agevolare" la ricerca di contenuti, in particolare eventi:
 
 # studente di scuola superiore
 # insegnante di scuola superiore
 # studente universitario
+# "tutti gli interessati"
 
 
 ----
@@ -35,4 +36,14 @@ almeno 4 tipologie di evento:
 
 gli eventi hanno
 * 1 tipologia
-* 1 o più ambiti - tutti gli ambiti
+* 1 o più ambiti / tutti gli ambiti
+* possono avere form di iscrizione
+
+----
+principali tipi di pagina
+* pagina di presentazione dell'ambito + raccolta delle attività legate all'ambito
+* scheda laboratorio -> legata a evento con calendario anno per anno
+* evento
+
+
+
