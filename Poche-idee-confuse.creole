@@ -13,7 +13,7 @@
 ----
 
 
-almeno 3 categorie di navigatori per cui "agevolare" la ricerca di contenuti, in particolare eventi:
+almeno 3/4 categorie di navigatori per cui "agevolare" la ricerca di contenuti, in particolare eventi:
 
 # studente di scuola superiore
 # insegnante di scuola superiore
@@ -38,6 +38,8 @@ gli eventi hanno
 * 1 tipologia
 * 1 o più ambiti / tutti gli ambiti
 * possono avere form di iscrizione
+* possono dover essere raggruppati
+* possono essere relativi a un laboratorio (e quindi legati alla scheda laboratorio)
 
 ----
 principali tipi di pagina
