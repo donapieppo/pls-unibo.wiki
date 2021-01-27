@@ -30,7 +30,11 @@ almeno 4 tipologie di evento:
 * corsi di formazione per insegnanti
 * divulgazione
 
-
+----
+principali tipi di pagina
+* pagina di presentazione dell'ambito + raccolta delle attività legate all'ambito
+* scheda laboratorio -> legata a evento con calendario anno per anno
+* evento
 ----
 
 
@@ -41,11 +45,7 @@ gli eventi hanno
 * possono dover essere raggruppati
 * possono essere relativi a un laboratorio (e quindi legati alla scheda laboratorio)
 
-----
-principali tipi di pagina
-* pagina di presentazione dell'ambito + raccolta delle attività legate all'ambito
-* scheda laboratorio -> legata a evento con calendario anno per anno
-* evento
+
 
 
 
